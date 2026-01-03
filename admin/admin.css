@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.admin-menu a,
+.btn {
+    background: #2d89ef;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.admin-menu a:hover,
+.btn:hover {
+    background: #1b5fbf;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th {
+    background: #2d89ef;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+img {
+    border-radius: 4px;
+}
